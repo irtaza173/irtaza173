@@ -1,0 +1,161 @@
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0d9488&height=210&section=header&text=Irtaza%20Nadeem&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Senior%20Full-Stack%20Developer%20%E2%80%A2%20.NET%20%E2%80%A2%20Angular%20%E2%80%A2%20React&descSize=18&descAlignY=58&animation=fadeIn" alt="Irtaza Nadeem" />
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=640&lines=I+build+secure+.NET+Core+APIs+%26+microservices;Angular+%2B+React+front-ends+that+feel+fast;Healthcare+%E2%80%A2+E-commerce+%E2%80%A2+5%2B+years+in+production" alt="Typing intro" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://irtaza-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0d9488?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/irtaza-nadeem-12a4b4225/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://komarev.com/ghpvc/?username=irtaza173&style=for-the-badge&color=1e3a8a&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
+
+---
+
+## 👨‍💻 About me
+
+```csharp
+public sealed record Developer
+{
+    public string Name      => "Irtaza Nadeem";
+    public string Role      => "Senior Full-Stack Developer";
+    public string Location  => "Islamabad, Pakistan 🇵🇰";
+    public int    Years     => 5;
+    public string[] Domains => ["Healthcare", "E-commerce", "SaaS"];
+    public string Now       => "Building the MYIDC Patient Portal @ Islamabad Diagnostic Centre";
+    public string[] Loves   => ["Clean Architecture", "Secure APIs", "Microservices", "Snappy UIs"];
+}
+```
+
+- 🏥 Shipping **patient-facing healthcare software**: report access, bookings and secure auth
+- 🛒 Built **commerce features** (browse → cart → checkout) for a Danish retail platform
+- 🧩 Designing **.NET Core microservices** that talk over REST and **RabbitMQ**
+- 🌱 Currently going deeper on **Kubernetes, Helm and system design**
+
+---
+
+## 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,react,ts,js,html,css,tailwind,bootstrap,materialui&perline=11" alt="Frontend & backend" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,supabase,rabbitmq,azure,docker,kubernetes,githubactions,git,postman,visualstudio,vscode,jest&perline=14" alt="Data, cloud & tools" />
+</p>
+
+| Area | Tools |
+|---|---|
+| **Backend** | C#, .NET Core, ASP.NET MVC / Web API, Entity Framework Core, REST, Microservices, RabbitMQ |
+| **Frontend** | Angular, React, TypeScript, Tailwind CSS, Material UI, Bootstrap |
+| **Data** | MySQL, MariaDB, MongoDB, Firebase, Supabase |
+| **Security & Cloud** | JWT, role-based auth, Azure, Docker, Kubernetes, Helm, CI/CD |
+| **Testing** | xUnit, Jest, Jasmine, Karma, Postman |
+
+---
+
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏥 [MedSlot API](https://github.com/irtaza173/MedSlot-API)
+Clinic appointment-booking REST API in **.NET 10** using Clean Architecture, JWT auth with Patient/Doctor/Admin roles, EF Core, double-booking protection, OpenAPI docs, xUnit tests, Docker and CI.
+
+![.NET](https://img.shields.io/badge/.NET_10-512BD4?logo=dotnet&logoColor=white)
+![EF Core](https://img.shields.io/badge/EF_Core-512BD4)
+![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🛒 [ShopFlow Microservices](https://github.com/irtaza173/ShopFlow-Microservices)
+Event-driven e-commerce backend: **Catalog** and **Ordering** services behind a **YARP gateway**. They talk through **RabbitMQ** events, and the whole stack starts with one `docker compose up`.
+
+![.NET](https://img.shields.io/badge/.NET_10-512BD4?logo=dotnet&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white)
+![YARP](https://img.shields.io/badge/YARP-gateway-0d9488)
+![Docker](https://img.shields.io/badge/Compose-2496ED?logo=docker&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧾 [Invoice Creator](https://github.com/irtaza173/Invoice-Creator)
+Professional invoice builder in **React + TypeScript**: line items, tax and discounts, multi-currency, saved invoices, a live preview and one-click PDF export.
+
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### ✅ [TaskFlow Angular](https://github.com/irtaza173/TaskFlow-Angular)
+Kanban board in **Angular** with standalone components, **Signals**, CDK drag-and-drop, priorities, search and local persistence.
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Signals](https://img.shields.io/badge/Signals-reactive-DD0031)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 [Portfolio](https://github.com/irtaza173/Irtaza-Portfolio) · [live ↗](https://irtaza-portfolio.vercel.app)
+My personal portfolio: projects, experience and contact, built with React + Vite and deployed on Vercel.
+
+</td>
+<td width="50%" valign="top">
+
+### 🏢 [Nexora Solutions](https://github.com/irtaza173/Nexora-Solutions) · [live ↗](https://irtaza-company.vercel.app)
+Marketing site for a software agency, built with React + Vite and deployed on Vercel.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 💼 Experience
+
+| Role | Company | When |
+|---|---|---|
+| **Full-Stack Developer** | Islamabad Diagnostic Centre (IDC) · 🇵🇰 | Feb 2025 – Present |
+| **Full-Stack Developer** | Embrace IT · 🇩🇰 | Mar 2023 – Jan 2025 |
+| **Full-Stack Developer (Remote)** | Ultimus · 🇺🇸 | Nov 2023 – Apr 2024 |
+| **Back-End Developer** | App In Snap · 🇵🇰 | Mar 2021 – Jan 2023 |
+
+🎓 **BS Computer Science**, SZABIST Islamabad (2017 – 2021)
+
+---
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=irtaza173&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=irtaza173&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=irtaza173&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=irtaza173&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+</p>
+
+---
+
+<p align="center">
+  <b>Open to full-stack .NET / Angular / React roles and freelance projects. Let's build something great.</b>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d9488,50:1e3a8a,100:0f172a&height=110&section=footer" alt="footer" />
+</p>
