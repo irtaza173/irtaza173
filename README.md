@@ -140,14 +140,20 @@ Marketing site for a software agency, built with React + Vite and deployed on Ve
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=irtaza173&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=irtaza173&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" width="100%" />
+</p>
+<p align="center">
+  <img src="profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats" height="180" />
+  <img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" height="180" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=irtaza173&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=irtaza173&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/irtaza173/irtaza173/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/irtaza173/irtaza173/output/github-snake.svg" alt="Contribution snake" width="100%" />
+  </picture>
 </p>
 
 ---
