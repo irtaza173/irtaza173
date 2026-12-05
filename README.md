@@ -57,6 +57,57 @@ public sealed record Developer
 
 ---
 
+## 🆕 Live projects: try them in your browser
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://irtaza-queueless.vercel.app"><img src="https://raw.githubusercontent.com/irtaza173/Clinic-Queue-System/main/docs/card.webp" alt="QueueLess" width="100%" /></a>
+
+### 🏥 [QueueLess](https://github.com/irtaza173/Clinic-Queue-System) · [live ↗](https://irtaza-queueless.vercel.app)
+Digital tokens for clinics: reception, staff counters, a TV board that calls tokens aloud, and a phone page where patients track their wait.
+
+![Next.js](https://img.shields.io/badge/Next.js_16-000?logo=nextdotjs) ![React](https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://irtaza-shipboard.vercel.app"><img src="https://raw.githubusercontent.com/irtaza173/DevOps-Pipeline-Dashboard/main/docs/card.webp" alt="ShipBoard" width="100%" /></a>
+
+### 🚀 [ShipBoard](https://github.com/irtaza173/DevOps-Pipeline-Dashboard) · [live ↗](https://irtaza-shipboard.vercel.app)
+A CI/CD control room: live pipelines, a production approval gate, environment drift and deployment metrics.
+
+![Angular](https://img.shields.io/badge/Angular_22-DD0031?logo=angular&logoColor=white) ![Signals](https://img.shields.io/badge/Signals-zoneless-DD0031)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://irtaza-resume-analyzer.vercel.app"><img src="https://raw.githubusercontent.com/irtaza173/Resume-Analyzer/main/docs/card.webp" alt="Resume Analyzer" width="100%" /></a>
+
+### 🎯 [Resume Analyzer](https://github.com/irtaza173/Resume-Analyzer) · [live ↗](https://irtaza-resume-analyzer.vercel.app)
+See your resume the way hiring software does: match score, missing skills and specific fixes. Reads PDFs; nothing is uploaded.
+
+![React](https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://irtaza-splitly.vercel.app"><img src="https://raw.githubusercontent.com/irtaza173/Expense-Splitter-PWA/main/docs/card.webp" alt="Splitly" width="100%" /></a>
+
+### ➗ [Splitly](https://github.com/irtaza173/Expense-Splitter-PWA) · [live ↗](https://irtaza-splitly.vercel.app)
+Split trip and flat expenses and settle up in the fewest payments. Installable PWA that works offline.
+
+![React](https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB) ![PWA](https://img.shields.io/badge/PWA-offline-5A0FC8)
+
+</td>
+</tr>
+</table>
+
+---
+
 ## 🚀 Featured projects
 
 <table>
@@ -121,6 +172,13 @@ Marketing site for a software agency, built with React + Vite and deployed on Ve
 </td>
 </tr>
 </table>
+
+---
+
+## 🤝 Work with me
+
+I take on **freelance and contract work**: web apps, .NET APIs, dashboards, cloud deployments and clinic software.
+👉 **[See services and get in touch](https://irtaza-portfolio.vercel.app/#services)** · 📧 irtazashah39@gmail.com
 
 ---
 
