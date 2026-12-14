@@ -25,9 +25,9 @@ public sealed record Developer
     public string Name      => "Irtaza Nadeem";
     public string Role      => "Senior Full-Stack Developer";
     public string Location  => "Islamabad, Pakistan 🇵🇰";
-    public int    Years     => 5;
+    public int    Years     => 6;
     public string[] Domains => ["Healthcare", "E-commerce", "SaaS"];
-    public string Now       => "Building the MYIDC Patient Portal @ Islamabad Diagnostic Centre";
+    public string Now       => "Taking .NET, Angular & AWS projects: irtaza-portfolio.vercel.app";
     public string[] Loves   => ["Clean Architecture", "Secure APIs", "Microservices", "Snappy UIs"];
 }
 ```
