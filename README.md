@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=640&lines=I+build+secure+.NET+Core+APIs+%26+microservices;Angular+%2B+React+front-ends+that+feel+fast;Healthcare+%E2%80%A2+E-commerce+%E2%80%A2+5%2B+years+in+production" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=640&lines=I+build+secure+.NET+Core+APIs+%26+microservices;Angular+%2B+React+front-ends+that+feel+fast;Front+end+%E2%80%A2+APIs+%E2%80%A2+Cloud+%E2%80%A2+6+years+in+production" alt="Typing intro" />
   </a>
 </p>
 
@@ -26,14 +26,14 @@ public sealed record Developer
     public string Role      => "Senior Full-Stack Developer";
     public string Location  => "Islamabad, Pakistan 🇵🇰";
     public int    Years     => 6;
-    public string[] Domains => ["Healthcare", "E-commerce", "SaaS"];
+    public string[] WorksOn => ["Front end", "APIs", "Databases", "Cloud", "DevOps"];
     public string Now       => "Taking .NET, Angular & AWS projects: irtaza-portfolio.vercel.app";
     public string[] Loves   => ["Clean Architecture", "Secure APIs", "Microservices", "Snappy UIs"];
 }
 ```
 
-- 🏥 Shipping **patient-facing healthcare software**: report access, bookings and secure auth
-- 🛒 Built **commerce features** (browse → cart → checkout) for a Danish retail platform
+- 🖥️ Building **complete web applications end to end**, from the first screen to the cloud
+- ☁️ Taking dev builds safely to production on **AWS and Azure**, with CI/CD and automatic rollback
 - 🧩 Designing **.NET Core microservices** that talk over REST and **RabbitMQ**
 - 🌱 Currently going deeper on **Kubernetes, Helm and system design**
 
@@ -65,8 +65,8 @@ public sealed record Developer
 
 <a href="https://irtaza-queueless.vercel.app"><img src="https://raw.githubusercontent.com/irtaza173/Clinic-Queue-System/main/docs/card.webp" alt="QueueLess" width="100%" /></a>
 
-### 🏥 [QueueLess](https://github.com/irtaza173/Clinic-Queue-System) · [live ↗](https://irtaza-queueless.vercel.app)
-Digital tokens for clinics: reception, staff counters, a TV board that calls tokens aloud, and a phone page where patients track their wait.
+### 🎟️ [QueueLess](https://github.com/irtaza173/Clinic-Queue-System) · [live ↗](https://irtaza-queueless.vercel.app)
+Digital tokens for busy front desks: reception, staff counters, a TV board that calls tokens aloud, and a phone page where visitors track their wait.
 
 ![Next.js](https://img.shields.io/badge/Next.js_16-000?logo=nextdotjs) ![React](https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 
@@ -114,8 +114,8 @@ Split trip and flat expenses and settle up in the fewest payments. Installable P
 <tr>
 <td width="50%" valign="top">
 
-### 🏥 [MedSlot API](https://github.com/irtaza173/MedSlot-API)
-Clinic appointment-booking REST API in **.NET 10** using Clean Architecture, JWT auth with Patient/Doctor/Admin roles, EF Core, double-booking protection, OpenAPI docs, xUnit tests, Docker and CI.
+### 📅 [MedSlot API](https://github.com/irtaza173/MedSlot-API)
+Appointment-booking REST API in **.NET 10** using Clean Architecture, JWT auth with role-based access, EF Core, double-booking protection, OpenAPI docs, xUnit tests, Docker and CI.
 
 ![.NET](https://img.shields.io/badge/.NET_10-512BD4?logo=dotnet&logoColor=white)
 ![EF Core](https://img.shields.io/badge/EF_Core-512BD4)
@@ -125,8 +125,8 @@ Clinic appointment-booking REST API in **.NET 10** using Clean Architecture, JWT
 </td>
 <td width="50%" valign="top">
 
-### 🛒 [ShopFlow Microservices](https://github.com/irtaza173/ShopFlow-Microservices)
-Event-driven e-commerce backend: **Catalog** and **Ordering** services behind a **YARP gateway**. They talk through **RabbitMQ** events, and the whole stack starts with one `docker compose up`.
+### 📦 [ShopFlow Microservices](https://github.com/irtaza173/ShopFlow-Microservices)
+Event-driven order-processing backend: **Catalog** and **Ordering** services behind a **YARP gateway**. They talk through **RabbitMQ** events, and the whole stack starts with one `docker compose up`.
 
 ![.NET](https://img.shields.io/badge/.NET_10-512BD4?logo=dotnet&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white)
@@ -177,7 +177,7 @@ Marketing site for a software agency, built with React + Vite and deployed on Ve
 
 ## 🤝 Work with me
 
-I take on **freelance and contract work**: web apps, .NET APIs, dashboards, cloud deployments and clinic software.
+I take on **freelance and contract work**: web apps, .NET APIs, dashboards, cloud deployments and complete products.
 👉 **[See services and get in touch](https://irtaza-portfolio.vercel.app/#services)** · 📧 irtazashah39@gmail.com
 
 ---
