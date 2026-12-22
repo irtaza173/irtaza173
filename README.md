@@ -42,17 +42,17 @@ public sealed record Developer
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,react,ts,js,html,css,tailwind,bootstrap,materialui&perline=11" alt="Frontend & backend" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,angular,react,ts,js,html,css,tailwind,bootstrap,materialui&perline=12" alt="Frontend & backend" />
   <br/><br/>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,supabase,rabbitmq,azure,docker,kubernetes,githubactions,git,postman,visualstudio,vscode,jest&perline=14" alt="Data, cloud & tools" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,supabase,rabbitmq,aws,azure,docker,kubernetes,githubactions,git,postman,visualstudio,vscode,jest&perline=14" alt="Data, cloud & tools" />
 </p>
 
 | Area | Tools |
 |---|---|
-| **Backend** | C#, .NET Core, ASP.NET MVC / Web API, Entity Framework Core, REST, Microservices, RabbitMQ |
+| **Backend** | C#, .NET Core, ASP.NET MVC / Web API, Node.js, Entity Framework Core, REST, Microservices, RabbitMQ |
 | **Frontend** | Angular, React, TypeScript, Tailwind CSS, Material UI, Bootstrap |
-| **Data** | MySQL, MariaDB, MongoDB, Firebase, Supabase |
-| **Security & Cloud** | JWT, role-based auth, Azure, Docker, Kubernetes, Helm, CI/CD |
+| **Data** | SQL Server, MySQL, MariaDB, MongoDB, Firebase, Supabase |
+| **Security & Cloud** | JWT, role-based auth, AWS (ECS, CloudWatch), Azure, Docker, Kubernetes, Helm, CI/CD |
 | **Testing** | xUnit, Jest, Jasmine, Karma, Postman |
 
 ---
@@ -177,7 +177,9 @@ Marketing site for a software agency, built with React + Vite and deployed on Ve
 
 ## 🤝 Work with me
 
-I take on **freelance and contract work**: web apps, .NET APIs, dashboards, cloud deployments and complete products.
+I take on **freelance and contract work**, including white-label work for agencies: .NET APIs, Angular/React apps, legacy .NET upgrades, cloud deployments and complete products.
+
+🕒 **Availability:** 15–20 hrs/week, with overlap on US and UK working hours.
 👉 **[See services and get in touch](https://irtaza-portfolio.vercel.app/#services)** · 📧 irtazashah39@gmail.com
 
 ---
@@ -217,7 +219,7 @@ I take on **freelance and contract work**: web apps, .NET APIs, dashboards, clou
 ---
 
 <p align="center">
-  <b>Open to full-stack .NET / Angular / React roles and freelance projects. Let's build something great.</b>
+  <b>Available for freelance and contract .NET / Angular / React work. Let's build something great.</b>
 </p>
 
 <p align="center">
